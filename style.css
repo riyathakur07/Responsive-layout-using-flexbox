@@ -1,0 +1,54 @@
+/* Global styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar container */
+.navbar {
+    display: flex; /* Enables Flexbox */
+    justify-content: space-between; /* Space between logo & links */
+    align-items: center; /* Vertically centers items */
+    padding: 15px 30px;
+    background-color: #0a3d62;
+    color: white;
+}
+
+/* Navigation links */
+.nav-links {
+    display: flex; /* Aligns list items in a row */
+    list-style: none;
+    gap: 20px; /* Space between items */
+}
+
+/* Cards container */
+.cards {
+    display: flex; /* Enables flex layout */
+    flex-wrap: wrap; /* Allows cards to move to next line on small screens */
+    justify-content: center; /* Centers cards horizontally */
+    gap: 20px;
+    padding: 40px;
+}
+
+/* Individual card */
+.card {
+    width: 200px;
+    padding: 30px;
+    background-color: #f1f2f6;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Responsive for mobile */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column; /* Stacks navbar items vertically */
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+    }
+}
